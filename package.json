@@ -1,0 +1,25 @@
+{
+  "name": "odin-restaurant-page",
+  "version": "1.0.0",
+  "description": "Restaurant Page project from The Odin Project in the Organizing Your JavaScript Code section of the JavaScript course.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jonasbj99/odin-restaurant-page.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jonasbj99/odin-restaurant-page/issues"
+  },
+  "homepage": "https://github.com/jonasbj99/odin-restaurant-page#readme",
+  "devDependencies": {
+    "webpack": "^5.114.4",
+    "webpack-cli": "^8.0.0",
+    "webpack-dev-server": "^6.4.1"
+  }
+}
