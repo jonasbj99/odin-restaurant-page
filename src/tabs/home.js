@@ -1,9 +1,9 @@
-import heroSrc from "../assets/images.png";
+import heroImg from "../assets/color-image.jpg";
 
 export default function (parent) {
 	const hero = document.createElement("img");
-	hero.src = heroSrc;
-	hero.classList.add("hero-img");
+	hero.src = heroImg;
+	hero.classList.add("home-hero");
 	parent.appendChild(hero);
 
 	const descContainer = document.createElement("div");
