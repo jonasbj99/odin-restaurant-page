@@ -7,6 +7,7 @@ export default function (parent) {
 	parent.appendChild(hero);
 
 	const descContainer = document.createElement("div");
+	descContainer.classList.add("desc-container");
 
 	const descTitle = document.createElement("h1");
 	descTitle.textContent = "Restaurant Name";
