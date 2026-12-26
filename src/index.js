@@ -13,10 +13,12 @@ homeBtn.addEventListener("click", () => showContent(home));
 menuBtn.addEventListener("click", () => showContent(menu));
 aboutBtn.addEventListener("click", () => showContent(about));
 
-function showContent(tab) {
+function showContent(tab, btn) {
 	contentSection.replaceChildren(); // Clear content
-
 	tab(contentSection);
+	setActiveBtn(btn);
 }
+
+function setActiveBtn(btn) {}
 
 home(contentSection); // Initial page
