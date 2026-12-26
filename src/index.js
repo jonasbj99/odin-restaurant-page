@@ -26,4 +26,4 @@ function setActiveBtn(btn) {
 	btn.classList.add("active");
 }
 
-home(contentSection); // Initial page
+showContent(home, homeBtn); // Initial page
