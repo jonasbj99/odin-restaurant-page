@@ -9,9 +9,9 @@ const aboutBtn = document.getElementById("aboutBtn");
 const contentSection = document.getElementById("content");
 
 // Event listeners
-homeBtn.addEventListener("click", () => showContent(home));
-menuBtn.addEventListener("click", () => showContent(menu));
-aboutBtn.addEventListener("click", () => showContent(about));
+homeBtn.addEventListener("click", () => showContent(home, homeBtn));
+menuBtn.addEventListener("click", () => showContent(menu, menuBtn));
+aboutBtn.addEventListener("click", () => showContent(about, aboutBtn));
 
 function showContent(tab, btn) {
 	contentSection.replaceChildren(); // Clear content
@@ -19,6 +19,11 @@ function showContent(tab, btn) {
 	setActiveBtn(btn);
 }
 
-function setActiveBtn(btn) {}
+function setActiveBtn(btn) {
+	const navArr = [homeBtn, menuBtn, aboutBtn];
+	navArr.forEach((el) => el.classList.remove("active"));
+
+	btn.classList.add("active");
+}
 
 home(contentSection); // Initial page

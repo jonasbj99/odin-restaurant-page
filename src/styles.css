@@ -93,18 +93,23 @@ header {
 			border-radius: 0.5rem;
 			border: none;
 			cursor: pointer;
-			transition: all 0.2s;
+			transition:
+				color 0.25s,
+				background-color 0.25s,
+				transform 0.15s;
 			box-shadow: 0 0 2px rgba(0, 0, 0, 0.3);
+
+			&:hover {
+				transform: scale(1.1);
+			}
+
+			&:active {
+				transform: scale(0.95);
+			}
 
 			&.active {
 				color: var(--main-col);
-				background-color: rgba(0, 0, 0, 0.7);
-			}
-
-			&:hover {
-				color: var(--main-col);
-				background-color: var(--text-col);
-				transform: scale(1.1);
+				background-color: rgba(32, 32, 32, 0.8);
 			}
 		}
 
