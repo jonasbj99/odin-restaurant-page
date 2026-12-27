@@ -1,6 +1,7 @@
 {
   "name": "odin-restaurant-page",
   "version": "1.0.0",
+  "type": "module",
   "description": "Restaurant Page project from The Odin Project in the Organizing Your JavaScript Code section of the JavaScript course.",
   "main": "index.js",
   "scripts": {
