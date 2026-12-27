@@ -44,7 +44,7 @@ h6 {
 	--text-col: rgba(32, 32, 32, 1);
 	--title-font: "League Spartan", Arial, sans-serif;
 	--text-font: "Source Sans 3", Verdana, sans-serif;
-	--back-shadow: 0 0 0.3rem rgba(0, 0, 0, 0.3);
+	--back-shadow: 0 0 0.2rem rgba(0, 0, 0, 0.3);
 }
 
 body {
@@ -94,7 +94,7 @@ header {
 				color 0.25s,
 				background-color 0.25s,
 				transform 0.15s;
-			box-shadow: 0 0 2px rgba(0, 0, 0, 0.3);
+			box-shadow: var(--back-shadow);
 
 			&:hover {
 				transform: scale(1.1);
@@ -159,5 +159,46 @@ header {
 }
 
 /* Menu */
+.menu-list {
+	margin: 5rem auto;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 2rem;
+
+	.menu-item {
+		display: grid;
+		grid-template-columns: 15rem 10rem;
+		align-items: center;
+		gap: 2rem;
+		padding: 2rem;
+		border-radius: 1rem;
+		box-shadow: var(--back-shadow);
+
+		.menu-item-info {
+			display: flex;
+			flex-direction: column;
+			gap: 1rem;
+			text-wrap: pretty;
+			max-height: 8rem;
+			overflow: hidden;
+
+			p {
+				display: -webkit-box;
+				line-clamp: 4;
+				-webkit-line-clamp: 4;
+				-webkit-box-orient: vertical;
+			}
+		}
+
+		img {
+			width: 10rem;
+			height: 10rem;
+			object-fit: cover;
+			border-radius: 1rem;
+			box-shadow: var(--back-shadow);
+		}
+	}
+}
 
 /* About */
