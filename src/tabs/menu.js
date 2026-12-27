@@ -10,7 +10,7 @@ const foodArr = [
 	},
 	{
 		name: "Pizza",
-		desc: "Description of pizza, actually a super duper long description. It is important to test the design structural integrity when under a lot of pressure.",
+		desc: "Description of pizza, actually a super duper long description. It is important to test the structural integrity of the design, when it is under a lot of pressure.",
 		img: pizzaImg,
 	},
 ];
