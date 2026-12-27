@@ -1,4 +1,4 @@
-import heroImg from "../assets/color-image.jpg";
+import heroImg from "../assets/images/color-image.jpg";
 
 export default function (parent) {
 	const hero = document.createElement("img");
