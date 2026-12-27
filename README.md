@@ -25,3 +25,5 @@ Restaurant Page project from The Odin Project in the Organizing Your JavaScript 
 - Add other navigation options, "view our menu" on the home page
 
 - Fit footer under nav bar
+
+- Scroll to top on content swap
