@@ -202,3 +202,38 @@ header {
 }
 
 /* About */
+.about-page {
+	padding: 3rem;
+	display: grid;
+	place-items: center;
+
+	.about-grid {
+		width: 40rem;
+		height: 40rem;
+		display: grid;
+		grid-template-columns: 1fr 1fr 1fr 1fr;
+		grid-template-rows: 1fr 1fr 1fr 1fr;
+		gap: 1rem;
+
+		.about-title {
+			grid-area: 1 / 1 / 2 / 4;
+		}
+
+		.about-desc {
+			grid-area: 2 / 1 / 5 / 3;
+		}
+
+		.about-loc {
+			grid-area: 3 / 3 / 5 / 5;
+		}
+
+		.about-contact {
+			grid-area: 1 / 4 / 3 / 5;
+		}
+
+		& > div {
+			border-radius: 1rem;
+			box-shadow: var(--back-shadow);
+		}
+	}
+}
